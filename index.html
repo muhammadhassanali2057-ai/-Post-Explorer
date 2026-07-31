@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-compass"></i>
+            <h2>Post Explorer</h2>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search Posts...">
+
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+    </header>
+
+    <!-- Main Layout -->
+    <div class="container">
+
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+
+            <h2>All Posts</h2>
+
+            <div id="loading" class="loading hidden">
+                <i class="fa-solid fa-spinner fa-spin"></i>
+                Loading...
+            </div>
+
+            <div id="postsList" class="posts-list"></div>
+
+        </aside>
+
+        <!-- Right Section -->
+        <main class="content">
+
+            <div id="modalLoading" class="loading hidden">
+                <i class="fa-solid fa-spinner fa-spin"></i>
+                Loading...
+            </div>
+
+            <div id="postDetail" class="post-detail">
+
+                <div class="placeholder">
+
+                    <i class="fa-regular fa-file-lines"></i>
+
+                    <h2>Welcome</h2>
+
+                    <p>
+                        Click any post from the left side
+                        to view full details.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
